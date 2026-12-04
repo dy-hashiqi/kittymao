@@ -6,7 +6,7 @@
 
 最新版本：[Releases](https://github.com/dy-hashiqi/kittymao/releases/latest)
 
-- [v1.0.0 屏幕碎纸机-kitty猫+胖胖版.zip](https://github.com/dy-hashiqi/kittymao/releases/download/v1.0.0/%E5%B1%8F%E5%B9%95%E7%A2%8E%E7%BA%B8%E6%9C%BA-kitty%E7%8C%AB%2B%E8%83%96%E8%83%96%E7%89%88.zip)
+- [下载 屏幕碎纸机-kitty猫+胖胖版.zip（v1.0.0）](https://github.com/dy-hashiqi/kittymao/releases/download/v1.0.0/kittymao-v1.0.0.zip)
 
 下载后解压，双击 `屏幕碎纸机-胖胖.exe` 即可运行。
 
